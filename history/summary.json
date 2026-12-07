@@ -4,9 +4,9 @@
     "url": "https://manyscreens.com/",
     "icon": "https://icons.duckduckgo.com/ip3/manyscreens.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -15,14 +15,16 @@
     "timeWeek": 830,
     "timeMonth": 870,
     "timeYear": 870,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-07": 0
+    }
   },
   {
     "name": "Server",
     "url": "https://manyscreens.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/manyscreens.com.ico",
     "slug": "server",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
